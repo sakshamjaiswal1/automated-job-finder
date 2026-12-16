@@ -1,0 +1,15 @@
+/target
+
+/private/
+.env*
+
+server/target/
+node_modules/
+client/dist/
+**/private/
+*.sqlite*
+*.pdf
+.DS_Store
+
+client/test-results/
+client/playwright-report/

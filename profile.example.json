@@ -1,0 +1,7 @@
+{
+  "name":"Example Engineer","email":"applicant@example.org","links":["https://github.com/example"],
+  "intro":"I build full-stack products.",
+  "proof":{"web":"I build web apps.","web3":"I work on Web3.","mobile":"I build mobile apps.","systems":"I build Rust services."},
+  "directory":"private","resumes":{"web":"web.pdf","mobile":"mobile.pdf","web3":"web3.pdf"},
+  "target":100000,"daily_limit":3,"allowed_domains":[]
+}
